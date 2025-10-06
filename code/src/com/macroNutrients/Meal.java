@@ -12,7 +12,7 @@ public class Meal {
     }
 
     public void showMeal(String customerName, String dietPlan) {
-        System.out.println("\n🍽️ Customer: " + customerName + " (" + dietPlan + ")");
+        System.out.println("\n Customer: " + customerName + " (" + dietPlan + ")");
         System.out.println("   Carbs: " + carb.getName());
         System.out.println("   Protein: " + protein.getName());
         System.out.println("   Fats: " + fat.getName());

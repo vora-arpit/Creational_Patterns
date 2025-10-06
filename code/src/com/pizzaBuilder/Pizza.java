@@ -14,8 +14,8 @@ public class Pizza {
     }
 
     public void eat() {
-        System.out.println("\n🍕 " + chainName + " Pizza");
-        System.out.println("Size: " + size);
-        System.out.println("Toppings: " + toppings);
+        System.out.println("\n" + chainName + " Pizza");
+        System.out.println(" Size: " + size);
+        System.out.println(" Toppings: " + toppings);
     }
 }

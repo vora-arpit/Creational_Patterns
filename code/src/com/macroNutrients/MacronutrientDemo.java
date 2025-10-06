@@ -8,12 +8,12 @@ public class MacronutrientDemo {
         MacronutrientAbstractFactory factory = producer.getFactory();
 
         Customer[] customers = {
-                new Customer("Alice", "No Restriction"),
-                new Customer("Bob", "Paleo"),
-                new Customer("Charlie", "Vegan"),
-                new Customer("Diana", "Nut Allergy"),
-                new Customer("Ethan", "No Restriction"),
-                new Customer("Fiona", "Paleo")
+                new Customer("Arpit", "No Restriction"),
+                new Customer("Prit", "Paleo"),
+                new Customer("Devansh", "Vegan"),
+                new Customer("Helin", "Nut Allergy"),
+                new Customer("Vansh", "No Restriction"),
+                new Customer("Nima", "Paleo")
         };
 
         for (Customer customer : customers) {
